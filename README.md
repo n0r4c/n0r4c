@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, sou fundador da NØR4C.
 
-<!--
-**n0r4c/n0r4c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Empreendedor e profissional de tecnologia, com atuação em desenvolvimento de software, cibersegurança e inteligência artificial.
 
-Here are some ideas to get you started:
+Atualmente, lidero a **NØR4C**, empresa focada no desenvolvimento de soluções digitais, sistemas inteligentes e tecnologias aplicadas a negócios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Áreas de conhecimento
+- Cibersegurança e segurança da informação
+- Linux, redes e infraestrutura
+- Desenvolvimento de software e aplicações web
+- Inteligência artificial e automação
+- Integrações, APIs e sistemas digitais
+- Hardware e tecnologias embarcadas
+
+🌐 **NØR4C:** https://n0r4c.com/landing
+
+*No Restriction.*
